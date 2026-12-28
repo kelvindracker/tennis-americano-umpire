@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Tennis umpire</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><meta name="theme-color" content="#173f7a">
+<style id="shellcss">
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:#173f7a;color:#fff;font:500 17px/1.4 "Barlow Semi Condensed","Arial Narrow",Arial,sans-serif}
+#login{max-width:460px;margin:auto;padding:48px 20px}
+#login h1{font-size:44px;line-height:1.05;font-weight:800;margin:0 0 24px}
+#login form{border:3px solid #fff;background:#2b6cb8;padding:18px;display:grid;gap:8px}
+#login label{font-weight:700}#login input{font:inherit;font-size:17px;width:100%;min-height:50px;border:0;border-radius:6px;padding:8px 12px;background:#fff;color:#10294f;margin-bottom:8px}
+#login button{font:inherit;font-size:20px;font-weight:700;min-height:56px;width:100%;border:0;border-radius:6px;background:#dcf23c;color:#10294f;cursor:pointer}
+#login :focus-visible{outline:4px solid #dcf23c;outline-offset:2px}#lmsg{font-weight:700;font-size:18px;margin:0 0 16px}#lmsg:empty{display:none}
+</style></head><body>
+<main id="login"><h1>Tennis umpire</h1><p id="lmsg" role="alert"></p><p id="wait">Opening…</p>
+<form id="lform" hidden><label for="lmail">Email</label><input id="lmail" type="email" autocomplete="username" autocapitalize="none" required><label for="lpass">Password</label><input id="lpass" type="password" autocomplete="current-password" required><button id="lgo">Log in</button></form>
+<button id="retry" hidden>Try again</button></main>
+<script src="config.js"></script><script src="guard.js"></script></body></html>
